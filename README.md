@@ -5,7 +5,7 @@ Estudos com Gustavo Guanabara
 
 <p><a href="https://cleberch025.github.io/html-css/exercicios/ex001/index.html" target="_blank" rel="next">Executar exercicio 1</a></p>
 
-<p><a href="cleberch025.github.io/html-css/exercicios/ex002/index.html" target="_blank">EXECUTAR EXERCICIO 2</a></p>
+<p><a href="https://cleberch025.github.io/html-css/exercicios/ex002/index.html" target="_blank">EXECUTAR EXERCICIO 2</a></p>
 
 
  <p><a href="cleberch025.github.io/html-css/exercicios/ex003/index.html" target="_blank">EXECUTAR EXERCICIO 3</a></p>
