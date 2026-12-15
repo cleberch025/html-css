@@ -17,11 +17,14 @@
     <h1>Reproduzindo Audio</h1>
     <p>Aprendendo a reproduzir audio em HTML5</p>
 
-    <audio controls autoplay>
+    <audio preload="metadata"  controls loop>
         <source src="midia/neffex-cold.mp3" type="audio/mpeg">
         <source src="midia/neffex-cold.ogg" type="audio/ogg">
         <source src="midia/neffex-cold.wav" type="audio/wav"> 
     </audio>
+
+    <p>Infelizmente seu navegador não consegue reproduzir áudio</p>
+    <a href="midia/neffex-cold.mp3" download="midia/neffex-cold.mp3" type="audio/mpeg">Clique aqui para baixar o áudio MP3</a>
     
     <!--Formatos que são compatíveis MP3 WAV OGG-->
 
